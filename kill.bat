@@ -1,0 +1,1 @@
+taskkill /im Fight.exe /f
